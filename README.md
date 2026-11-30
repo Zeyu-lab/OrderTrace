@@ -2,7 +2,11 @@
 
 **A local testbed for reliable order synchronization between a storefront and a warehouse.**
 
-**Status:** Project plan. Implementation is pending.
+**Current milestone:** Alpha 0.1
+
+**Status:** Repository scaffold complete. Implementation is pending.
+
+The first implementation checkpoint is to start the Express API on localhost, send one synthetic order to `POST /webhooks/orders`, and verify that the response includes `status: received` and the original event and order IDs.
 
 ## The problem
 
