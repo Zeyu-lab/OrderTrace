@@ -1,0 +1,6 @@
+{
+  "name": "ordertrace",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A local testbed for reliable order synchronization."
+}
