@@ -18,7 +18,7 @@ OrderTrace will reproduce this failure over HTTP on localhost, check the results
 4. Verify that **four HTTP requests result in exactly two fulfillment tasks**, one for each expected order ID.
 5. Generate a local report that groups the two timeouts and shows the timeline for each order.
 
-The test passes when both orders are fulfilled exactly once. The simulated timeouts are expected and appear in the report.
+The test passes when SQLite contains exactly one fulfillment task for each order. The simulated timeouts are expected and appear in the report.
 
 ## Planned design
 
@@ -40,4 +40,4 @@ The test passes when both orders are fulfilled exactly once. The simulated timeo
 
 The report will list missing or duplicate order IDs, link each finding to the relevant log entries, and include a command to rerun the scenario locally.
 
-**Stack:** Node.js, Express, SQLite, and GitHub Actions. The API, database, and report run locally. GitHub Actions will run the same checks when code is pushed.
+**Stack:** Node.js, Express, SQLite, and GitHub Actions. The API and database run locally, and the report is saved as a local file. GitHub Actions will run the same checks when code is pushed.
